@@ -1,0 +1,139 @@
+body{
+  margin: 0;
+  animation: bgmbg 8s infinite;
+}
+
+@keyframes bgmbg {
+  0%   { background-color:#1A1A2E; }
+  25%  { background-color:#16213E; }
+  50%  { background-color: midnightblue; }
+  75%  { background-color: #1A1A2E; }
+  100% { background-color: #16213E; }
+}
+
+.container {
+  display: flex;
+  align-items: center;
+  gap: 20px;
+  height: 80px
+}
+
+header{
+  background-color: #0D1B2A;
+}
+
+.kanan{
+   color: #E0E1DD;
+   font-size: 8px;
+   text-shadow: 0 0 10px #FFD600;
+   font-family: "Saira", sans-serif;
+}
+   
+.fotoaja{
+  border: 2px solid #FFD600;
+  border-radius: 70px;
+  width: 60px;
+}
+
+header{
+  background-color: #0D1B2A;
+}
+
+main{
+ height: 850px; 
+}
+
+footer{
+  background-color:#0D1B2A;
+  height: 58px;
+  margin: 0;
+  padding: 0;
+  border-radius: 2px;
+  margin-top: 40px;
+}
+
+.menu{
+  margin-top: -40px;
+  gap: 8px;
+  margin-left: 7px;
+  display: flex;
+  text-shadow: 0 0 10px #FFD600;
+     color: #E0E1DD;
+}
+
+a{
+  text-decoration: none;
+  color: #FFD600;
+}
+
+.rata{
+  display: flex;
+  justify-content: center;
+  gap:10px ;
+}
+
+.rata img{
+  width: 78px;
+  height: auto;
+  margin-top: 20px;
+  border: 2px solid #FFD600;
+}
+
+.text{
+  margin-top: 13px;
+  margin-left: 7px;
+  text-shadow: 0 0 10px #FFD600;
+     color: #E0E1DD;
+}
+
+.ciri, .ciri2{
+  font-size: 20px;
+  margin-left: 7px ;
+  text-shadow: 0 0 10px #FFD600;
+     color: #E0E1DD;
+}
+
+
+hr{
+  border: none;
+  height: 0.1px;
+  background-color: #FFD600;
+}
+
+ul, section{
+  margin-top: 5px;
+  margin-left: -13px;
+}
+
+section{
+  margin-top: 15px;
+  text-shadow: 0 0 10px #FFD600;
+     color: #E0E1DD;
+}
+
+li{
+  font-weight: bold;
+}
+
+.tori{
+  gap: 10px;
+}
+
+.foto3{
+  margin-left: 13px;
+  margin-top: 7px;
+  border-radius: 10px;
+  border:1px solid #FFD600 ;
+}
+
+.gatau{
+  margin-top: 20px;
+  margin-left: 10px;
+  text-shadow: 0 0 10px #FFD600;
+     color: #E0E1DD;
+}
+
+li{
+  text-shadow: 0 0 10px #FFD600;
+     color: #E0E1DD;
+}
